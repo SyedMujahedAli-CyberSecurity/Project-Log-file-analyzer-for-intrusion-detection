@@ -1,0 +1,1 @@
+[{"source":"ssh","ip":"::1","count":8,"type":"ssh_bruteforce","time_start":null,"blacklisted":true},{"source":null,"ip":"::1","count":301,"type":"apache_DoS","time_start":1757221560000,"blacklisted":true},{"source":null,"ip":"::1","count":33,"type":"apache_scanning","time_start":null,"blacklisted":true}]

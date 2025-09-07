@@ -1,0 +1,44 @@
+Sep 03 22:16:10 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 03 22:16:10 kali sshd[87786]: Server listening on 0.0.0.0 port 22.
+Sep 03 22:16:10 kali sshd[87786]: Server listening on :: port 22.
+Sep 03 22:16:10 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 03 22:18:39 kali sshd-session[88797]: Invalid user fakeuser from ::1 port 51538
+Sep 03 22:18:49 kali sshd-session[88797]: pam_unix(sshd:auth): check pass; user unknown
+Sep 03 22:18:49 kali sshd-session[88797]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1
+Sep 03 22:18:49 kali sshd-session[88797]: pam_winbind(sshd:auth): getting password (0x00000388)
+Sep 03 22:18:49 kali sshd-session[88797]: pam_winbind(sshd:auth): pam_get_item returned a password
+Sep 03 22:18:51 kali sshd-session[88797]: Failed password for invalid user fakeuser from ::1 port 51538 ssh2
+Sep 03 22:18:56 kali sshd-session[88797]: pam_unix(sshd:auth): check pass; user unknown
+Sep 03 22:18:56 kali sshd-session[88797]: pam_winbind(sshd:auth): getting password (0x00000388)
+Sep 03 22:18:56 kali sshd-session[88797]: pam_winbind(sshd:auth): pam_get_item returned a password
+Sep 03 22:18:57 kali sshd-session[88797]: Failed password for invalid user fakeuser from ::1 port 51538 ssh2
+Sep 03 22:19:00 kali sshd-session[88797]: pam_unix(sshd:auth): check pass; user unknown
+Sep 03 22:19:00 kali sshd-session[88797]: pam_winbind(sshd:auth): getting password (0x00000388)
+Sep 03 22:19:00 kali sshd-session[88797]: pam_winbind(sshd:auth): pam_get_item returned a password
+Sep 03 22:19:02 kali sshd-session[88797]: Failed password for invalid user fakeuser from ::1 port 51538 ssh2
+Sep 03 22:19:04 kali sshd-session[88797]: Connection closed by invalid user fakeuser ::1 port 51538 [preauth]
+Sep 03 22:19:04 kali sshd-session[88797]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1
+Sep 05 18:35:54 kali sshd-session[97403]: Invalid user fakeuser from ::1 port 57024
+Sep 05 18:35:59 kali sshd-session[97403]: pam_unix(sshd:auth): check pass; user unknown
+Sep 05 18:35:59 kali sshd-session[97403]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1
+Sep 05 18:35:59 kali sshd-session[97403]: pam_winbind(sshd:auth): getting password (0x00000388)
+Sep 05 18:35:59 kali sshd-session[97403]: pam_winbind(sshd:auth): pam_get_item returned a password
+Sep 05 18:36:01 kali sshd-session[97403]: Failed password for invalid user fakeuser from ::1 port 57024 ssh2
+Sep 05 18:36:06 kali sshd-session[97403]: pam_unix(sshd:auth): check pass; user unknown
+Sep 05 18:36:06 kali sshd-session[97403]: pam_winbind(sshd:auth): getting password (0x00000388)
+Sep 05 18:36:06 kali sshd-session[97403]: pam_winbind(sshd:auth): pam_get_item returned a password
+Sep 05 18:36:08 kali sshd-session[97403]: Failed password for invalid user fakeuser from ::1 port 57024 ssh2
+Sep 05 18:36:13 kali sshd-session[97403]: pam_unix(sshd:auth): check pass; user unknown
+Sep 05 18:36:13 kali sshd-session[97403]: pam_winbind(sshd:auth): getting password (0x00000388)
+Sep 05 18:36:13 kali sshd-session[97403]: pam_winbind(sshd:auth): pam_get_item returned a password
+Sep 05 18:36:15 kali sshd-session[97403]: Failed password for invalid user fakeuser from ::1 port 57024 ssh2
+Sep 05 18:36:16 kali sshd-session[97403]: Connection closed by invalid user fakeuser ::1 port 57024 [preauth]
+Sep 05 18:36:16 kali sshd-session[97403]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1
+Sep 05 22:36:48 kali sshd-session[170172]: Accepted password for cybermaster2 from 192.168.0.102 port 59253 ssh2
+Sep 05 22:36:48 kali sshd-session[170172]: pam_unix(sshd:session): session opened for user cybermaster2(uid=1000) by cybermaster2(uid=0)
+Sep 06 01:13:38 kali sshd-session[199696]: Accepted password for cybermaster2 from 192.168.0.102 port 60326 ssh2
+Sep 06 01:13:38 kali sshd-session[199696]: pam_unix(sshd:session): session opened for user cybermaster2(uid=1000) by cybermaster2(uid=0)
+Sep 06 13:11:25 kali sshd-session[201915]: Accepted password for cybermaster2 from 192.168.0.102 port 61661 ssh2
+Sep 06 13:11:25 kali sshd-session[201915]: pam_unix(sshd:session): session opened for user cybermaster2(uid=1000) by cybermaster2(uid=0)
+Sep 07 04:51:30 kali sshd-session[241187]: Accepted password for cybermaster2 from 192.168.0.102 port 50546 ssh2
+Sep 07 04:51:30 kali sshd-session[241187]: pam_unix(sshd:session): session opened for user cybermaster2(uid=1000) by cybermaster2(uid=0)
